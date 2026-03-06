@@ -1,13 +1,21 @@
-"use client";
-
 import { redirect } from "next/navigation";
 import { authClient } from "@/app/_lib/auth-client";
+import { headers } from "next/headers";
+import { getHomeData } from "./_lib/api/fetch-generated";
+import dayjs from "dayjs";
 
-export default function Home() {
-  const { data: session, isPending } = authClient.useSession();
+export default async function Home() {
+  const session = await authClient.getSession({
+    fetchOptions: {
+      headers: await headers(),
+    },
+  });
 
-  if (isPending) return null;
-  if (!session) redirect("/auth");
+  if (!session.data?.user) redirect("/auth");
+
+  const homeData = await getHomeData(dayjs().format("YYYY-MM-DD"));
+
+  console.log({ homeData });
 
   return (
     <div className="flex min-h-svh items-center justify-center">
