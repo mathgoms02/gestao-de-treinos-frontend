@@ -7,6 +7,7 @@ import {
   getUserTrainData,
 } from "@/app/_lib/api/fetch-generated";
 import dayjs from "dayjs";
+import Image from "next/image";
 import { CircleCheck, CirclePercent, Hourglass } from "lucide-react";
 import { BottomNav } from "@/app/_components/bottom-nav";
 import { StreakBanner } from "./_components/streak-banner";
@@ -58,12 +59,9 @@ export default async function StatsPage() {
   return (
     <div className="flex min-h-svh flex-col bg-background pb-24">
       <div className="flex h-14 items-center px-5">
-        <p
-          className="text-[22px] uppercase leading-[1.15] text-foreground"
-          style={{ fontFamily: "var(--font-anton)" }}
-        >
-          Fit.ai
-        </p>
+        <h1 className="font-heading text-lg font-semibold text-foreground">
+          SMART GYM
+        </h1>
       </div>
 
       <div className="px-5">

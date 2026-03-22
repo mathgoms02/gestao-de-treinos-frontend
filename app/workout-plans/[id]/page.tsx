@@ -79,12 +79,13 @@ export default async function WorkoutPlanPage({
           />
         </div>
 
-        <p
-          className="relative text-[22px] uppercase leading-[1.15] text-background"
-          style={{ fontFamily: "var(--font-anton)" }}
-        >
-          Fit.ai
-        </p>
+        <Image
+          src="/smart-gym-logo.png"
+          alt="Smart Gym"
+          width={85}
+          height={38}
+          className="relative"
+        />
 
         <div className="relative flex w-full items-end justify-between">
           <div className="flex flex-col gap-3">

@@ -42,7 +42,7 @@ export default async function Home() {
       <div className="relative flex h-[296px] shrink-0 flex-col items-start justify-between overflow-hidden rounded-b-[20px] px-5 pb-10 pt-5">
         <div className="absolute inset-0" aria-hidden="true">
           <Image
-            src="/home-banner.jpg"
+            src="/home-banner-sg.png"
             alt=""
             fill
             className="object-cover"
@@ -57,12 +57,13 @@ export default async function Home() {
           />
         </div>
 
-        <p
-          className="relative text-[22px] uppercase leading-[1.15] text-background"
-          style={{ fontFamily: "var(--font-anton)" }}
-        >
-          Fit.ai
-        </p>
+        <Image
+          src="/smart-gym-logo.png"
+          alt="Smart Gym"
+          width={85}
+          height={38}
+          className="relative"
+        />
 
         <div className="relative flex w-full items-end justify-between">
           <div className="flex flex-col gap-1.5">

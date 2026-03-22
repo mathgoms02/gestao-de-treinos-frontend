@@ -27,7 +27,7 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: "FIT.AI",
+  title: "Smart Gym",
   description: "O app que vai transformar a forma como você treina.",
 };
 

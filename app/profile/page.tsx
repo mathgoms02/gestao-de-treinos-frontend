@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { authClient } from "@/app/_lib/auth-client";
 import { getUserTrainData, getHomeData } from "@/app/_lib/api/fetch-generated";
 import dayjs from "dayjs";
+import Image from "next/image";
 import { BottomNav } from "@/app/_components/bottom-nav";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Weight, Ruler, BicepsFlexed, User } from "lucide-react";
@@ -42,12 +43,9 @@ export default async function ProfilePage() {
   return (
     <div className="flex min-h-svh flex-col bg-background pb-24">
       <div className="flex h-[56px] items-center px-5">
-        <p
-          className="text-[22px] uppercase leading-[1.15] text-foreground"
-          style={{ fontFamily: "var(--font-anton)" }}
-        >
-          Fit.ai
-        </p>
+        <h1 className="font-heading text-lg font-semibold text-foreground">
+          SMART GYM
+        </h1>
       </div>
 
       <div className="flex flex-col items-center gap-5 px-5 pt-5">
